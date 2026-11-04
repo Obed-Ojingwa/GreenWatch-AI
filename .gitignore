@@ -1,6 +1,4 @@
 # secrets / local state
-.env
-.env.*
 !.env.example
 *.db
 storage_data/
@@ -21,7 +19,6 @@ frontend/dist/
 # os / editors
 .DS_Store
 .idea/
-.vscode/
 greenwatch-blueprint-v3.md
 docs/
 docs/*
@@ -33,3 +30,4 @@ Do_now.md
 Todo.md
 
 backend/test_it.py
+config.bat
